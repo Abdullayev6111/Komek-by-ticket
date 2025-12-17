@@ -1,0 +1,542 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  max-width: 1240px;
+  width: 100%;
+  margin: 0 auto;
+  background-color: white;
+}
+
+body {
+  background: #000 url('./assets/images/background-poster.png') center top repeat-y;
+}
+
+@font-face {
+  font-family: roboto-r;
+  font-weight: 400;
+  src: url(./assets/fonts/Roboto_Condensed-Regular.ttf);
+}
+
+@font-face {
+  font-family: roboto-m;
+  font-weight: 500;
+  src: url(./assets/fonts/Roboto_Condensed-Medium.ttf);
+}
+
+@font-face {
+  font-family: roboto-sb;
+  font-weight: 600;
+  src: url(./assets/fonts/Roboto_Condensed-SemiBold.ttf);
+}
+
+@font-face {
+  font-family: roboto-b;
+  font-weight: 700;
+  src: url(./assets/fonts/Roboto_Condensed-Bold.ttf);
+}
+
+/* Header start */
+
+header {
+  display: flex;
+  flex-direction: column;
+}
+
+.header-top-img {
+  width: 100%;
+  height: 385px;
+}
+
+.header-info {
+  width: 100%;
+  height: 92px;
+  padding: 23px 50px;
+  background-color: #123d4b;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header-info-contacts {
+  display: flex;
+  flex-direction: column;
+}
+
+.header-info-contacts h3 {
+  font-family: roboto-r;
+  font-size: 16px;
+  margin-bottom: 5px;
+  color: #fff;
+}
+
+.header-info-contacts p {
+  font-family: roboto-r;
+  font-size: 13px;
+  color: #a0aeb7;
+}
+
+.ticket-info-btn {
+  padding: 8px 16px;
+  background-color: #e92b43;
+  border-radius: 16px;
+  border: none;
+  gap: 10px;
+  font-family: roboto-m;
+  font-size: 14px;
+  color: #fff;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.ticket-info-btn:hover {
+  background-color: #fff;
+  color: #e92b43;
+}
+
+.header-info-links {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.header-info-links a {
+  width: 32px;
+  height: 32px;
+  background-color: #a0aeb7;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.3s ease;
+}
+
+.header-info-links a:hover {
+  transform: scale(1.07);
+}
+
+.header-content {
+  width: 100%;
+  height: 48px;
+  padding-left: 50px;
+  display: flex;
+  gap: 32px;
+  align-items: center;
+}
+
+.header-content a {
+  text-decoration: none;
+  font-family: roboto-r;
+  line-height: 42px;
+  font-size: 14px;
+  color: #010101;
+}
+
+.header-content a.active {
+  border-bottom: 3px solid #e92b43;
+}
+
+.login-btn {
+  width: 72px;
+  height: 32px;
+  border-radius: 16px;
+  background-color: #e92b43;
+  font-family: roboto-m;
+  font-size: 14px;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.review-btn {
+  width: 140px;
+  height: 32px;
+  border-radius: 16px;
+  background-color: #e92b43;
+  font-family: roboto-m;
+  font-size: 14px;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.review-btn:hover,
+.login-btn:hover {
+  background-color: #fff;
+  border: 2px solid #e92b43;
+  color: #e92b43;
+}
+
+/* Header end */
+
+/* Hero section start */
+
+.hero {
+  display: flex;
+  flex-direction: column;
+}
+
+.hero-top {
+  width: 100%;
+  height: 48px;
+  background-color: #f2f2f5;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding-left: 50px;
+}
+
+.hero-top button {
+  padding: 8px 16px;
+  background-color: white;
+  color: #000;
+  font-family: roboto-r;
+  font-size: 14px;
+  border-radius: 16px;
+  border: 1px solid #e7e7ec;
+  cursor: pointer;
+}
+
+.hero-top button:first-child {
+  background-color: #e92b43;
+  color: white;
+  font-family: roboto-m;
+  border: none;
+}
+
+.hero-content {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+  padding: 20px 50px 100px;
+}
+
+.hero-content-card {
+  width: 265px;
+  display: flex;
+  gap: 10px;
+  flex-direction: column;
+}
+
+.card-top {
+  width: 100%;
+  height: 384px;
+  position: relative;
+}
+
+.card-top img {
+  width: 100%;
+  height: 100%;
+}
+
+.card-content {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.card-content h1 {
+  font-family: roboto-r;
+  font-size: 24px;
+  color: #000;
+}
+
+.card-span {
+  padding: 3px 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 3px;
+  background-color: #f2f2f5;
+  color: #727276;
+  font-family: roboto-r;
+  font-size: 12px;
+}
+
+.ticket-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.premier-badge {
+  padding: 4px 8px;
+  background-color: #e92b43;
+  color: #fff;
+  font-family: roboto-m;
+  font-size: 14px;
+  position: absolute;
+  top: 8px;
+  right: 8px;
+}
+
+.price-card {
+  display: flex;
+  flex-direction: column;
+  width: 66px;
+}
+
+.price-card-top {
+  width: 100%;
+  height: 32px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #e92b43;
+  color: white;
+  font-family: roboto-m;
+  font-size: 15px;
+}
+
+.price-card-center {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2px 5px;
+}
+
+.price-card-bottom {
+  text-align: center;
+  font-family: roboto-r;
+  font-size: 10px;
+  color: #4c4c4f;
+  margin-top: 3px;
+}
+
+.price-card-center p {
+  font-family: roboto-r;
+  font-size: 11px;
+  color: #4c4c4f;
+}
+
+.tomorrow-session-btn {
+  width: 152px;
+  height: 32px;
+  background-color: #e92b43;
+  border-radius: 5px;
+  font-family: roboto-m;
+  font-size: 14px;
+  color: #fff;
+  border: none;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+/* Hero section end */
+
+/* Footer start */
+
+footer {
+  display: flex;
+  flex-direction: column;
+}
+
+.footer-info {
+  width: 100%;
+  height: 109px;
+  padding: 27px 50px;
+  background-color: #123d4b;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.footer-content {
+  width: 100%;
+  height: 220px;
+  padding: 28px 50px 19px;
+  background-color: #0c3542;
+  display: flex;
+  justify-content: space-between;
+}
+
+.footer-content-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.footer-content-menu h3 {
+  font-family: roboto-r;
+  font-size: 16px;
+  color: #fff;
+  margin-bottom: 12px;
+}
+
+.footer-content-menu p {
+  font-family: roboto-r;
+  font-size: 16px;
+  color: #a0aeb7;
+}
+
+.payments {
+  width: 417px;
+  display: flex;
+  flex-direction: column;
+  gap: 54px;
+}
+
+.payment-method-title {
+  font-family: roboto-r;
+  font-size: 16px;
+  color: #fff;
+}
+
+.payments p {
+  font-family: roboto-r;
+  font-size: 13px;
+  color: #a0aeb7;
+}
+
+.footer-links {
+  width: 100%;
+  height: 75px;
+  background-color: #0c3542;
+  padding: 21px 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid #a0aeb7;
+}
+
+.footer-links p {
+  font-family: roboto-r;
+  font-size: 14px;
+  color: #a0aeb7;
+}
+
+/* Footer end */
+
+/* Responsive Design start */
+
+@media (max-width: 992px) {
+  .hero-content {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 770px) {
+  .logo-img {
+    width: 140px;
+  }
+  .header-info {
+    padding: 20px;
+  }
+  .header-content {
+    padding-left: 30px;
+  }
+  .header-info-links a {
+    width: 26px;
+    height: 26px;
+  }
+  .header-info-links-img {
+    width: 22px !important;
+    height: 22px !important;
+  }
+  .header-info-contacts h3 {
+    font-size: 14px;
+  }
+  .header-info-contacts p {
+    font-size: 11px;
+  }
+  .hero-top {
+    padding-left: 20px;
+  }
+  .hero-content {
+    grid-template-columns: repeat(2, 1fr);
+    padding: 30px 40px 100px;
+    gap: 50px;
+  }
+  .hero-content-card {
+    width: 260px;
+  }
+  .hero-top button {
+    font-size: 12px;
+  }
+  .footer-info {
+    height: 89px;
+  }
+}
+
+@media (max-width: 578px) {
+  .header-links a {
+    display: none;
+  }
+  .header-content {
+    padding: 20px;
+  }
+  .hero-top {
+    padding-left: 15px;
+  }
+  .hero-top button {
+    font-size: 11px;
+    line-clamp: 1 !important;
+  }
+  .hero-top button:last-child {
+    display: none;
+  }
+  .hero-content {
+    padding-left: 20px;
+  }
+  .hero-content-card {
+    width: 240px;
+  }
+  .footer-info {
+    padding: 0px 20px;
+  }
+  .footer-content {
+    padding: 20px 20px;
+  }
+  .payments {
+    width: 300px;
+    gap: 20px;
+  }
+  .footer-links {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 482px) {
+  .ticket-info-btn {
+    display: none;
+  }
+  .hero-content {
+    grid-template-columns: repeat(1, 1fr);
+    padding: 30px 40px 100px;
+    gap: 50px;
+    place-items: center;
+  }
+  .hero-content-card {
+    width: 300px;
+  }
+  .hero-top button:nth-child(5) {
+    display: none;
+  }
+  .review-btn {
+    display: none;
+  }
+  .footer-contacts h3 {
+    font-size: 10px;
+  }
+  .footer-contacts p {
+    font-size: 10px;
+  }
+  .footer-info {
+    display: flex;
+    justify-content: space-between;
+  }
+  .payments {
+    width: 250px;
+    gap: 20px;
+  }
+  .payments p {
+    font-size: 11px;
+  }
+}
